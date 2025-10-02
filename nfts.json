@@ -138,5 +138,10 @@
         "name": "Chogzuki Genesis",
         "logo": "https://chogzuki.truthnode.xyz/chogzuki-genesis-logo.gif",
         "contracts": ["0x444e6a748aff7e812d36b68c774c6b5fdc3b0b43"]
-    }
+    },
+{
+  "name": "MONA BEAR",
+  "logo": null,
+  "contracts": ["0xdbfEa1ADf607c6f314FB95CB5764F60DdC9D68F5"]
+}
 ]
